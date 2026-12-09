@@ -1,24 +1,28 @@
 # 👋 Hi, I'm Sai Teja Thatikonda
 
-### Software Developer | Python | Backend Engineering | Distributed Systems | Data Engineering
+### Software Engineer | Application Developer @ Accenture | Python | SQL | Distributed Systems
 
-I'm a Computer Science graduate specializing in Artificial Intelligence and Machine Learning, currently working at **Accenture** as a Migration Analyst.
+I'm a Computer Science graduate specializing in Artificial Intelligence and Machine Learning, currently working at **Accenture as an Advanced App Engineering Associate**, with a focus on application development.
 
-I'm passionate about building reliable software systems, solving complex engineering problems, and developing data-driven applications. My interests span Python development, backend engineering, distributed systems, cloud computing, and data engineering.
+I'm passionate about building software applications, designing efficient solutions, solving complex engineering problems, and exploring emerging technologies.
 
-I enjoy exploring system design concepts, developing practical applications, and continuously improving my problem-solving skills through hands-on projects.
+My technical interests include Python development, backend engineering, distributed systems, cloud computing, data engineering, and Generative AI. I enjoy turning ideas into practical applications and continuously improving my engineering skills through hands-on projects.
 
 ---
 
 ## 💼 Professional Experience
 
-**Migration Analyst | Accenture**
+**Advanced App Engineering Associate | Accenture**
 
-- Working on enterprise application development and data migration workflows.
-- Analyzing, validating, and migrating data between legacy and target platforms.
-- Working with SQL Server, Java-based applications, JSP, and enterprise migration technologies.
-- Troubleshooting application issues and contributing to development improvements.
-- Collaborating with cross-functional teams to maintain data quality and application reliability.
+*Application Developer*
+
+- Working on the development and enhancement of Accenture Migration Workbench (AMW), an enterprise application.
+- Developing and modifying application components using Java, JSP, and SQL.
+- Implementing application enhancements and fixing code-level issues.
+- Working on file upload functionality, data handling, and application-side validations.
+- Analyzing existing codebases and improving application functionality.
+- Troubleshooting application defects and collaborating with developers on code reviews and deployments.
+- Working with Eclipse IDE, SQL Server Management Studio, and enterprise development tools.
 
 ---
 
@@ -30,7 +34,7 @@ I enjoy exploring system design concepts, developing practical applications, and
 - Designed a Python-based distributed file system simulator to explore distributed storage concepts.
 - Implemented file replication and metadata management.
 - Explored consistency and fault-tolerant read/write operations.
-- Implemented crash recovery and handling of node failures.
+- Worked on crash recovery and handling of node failures.
 - Focused on reliability and data availability in distributed environments.
 
 ### 2. Azure-Style Resource Load Balancer
@@ -80,32 +84,36 @@ I enjoy exploring system design concepts, developing practical applications, and
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 ### Backend & Web Development
+
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
 
 ### Data Analytics & Data Engineering
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 
 ### Databases
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 
 ### Tools & Technologies
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipseide&logoColor=white)
@@ -126,10 +134,10 @@ I enjoy exploring system design concepts, developing practical applications, and
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Certifications
 
 - 🥇 Winner of hackathons conducted by SR University, MGIT, and KITS.
-- 🏅 Participated in and achieved recognition through Unstop hackathons.
+- 🏅 Achievements through hackathon platforms such as Unstop.
 - 📜 Microsoft Azure AI Fundamentals.
 - 📜 AWS Academy Data Engineering Virtual Internship.
 - 📜 Cisco Python Essentials.
