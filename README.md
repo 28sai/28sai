@@ -1,75 +1,173 @@
-# 👋 Hi, I'm Sai Teja
+# 👋 Hi, I'm Sai Teja Thatikonda
 
-I'm a software engineering graduate with a strong passion for coding and problem-solving. Proficient in **Python**, **SQL**, **Power BI**, **Pandas & Numpy**, and **Data Analytics**, I have a solid foundation in data structures and algorithms. I am committed to continuous learning, always striving to enhance my skills and stay abreast of industry trends.
+### Software Developer | Python | Backend Engineering | Distributed Systems | Data Engineering
 
-## 👨‍💻 About Me
+I'm a Computer Science graduate specializing in Artificial Intelligence and Machine Learning, currently working at **Accenture** as a Migration Analyst.
 
-In addition to my proficiency in programming languages and web technologies, I have a comprehensive understanding of data analytics, particularly in the realm of Exploratory Data Analysis (EDA). This skill enables me to uncover insights and patterns within data, making it a valuable asset for projects involving data-driven decision-making.
+I'm passionate about building reliable software systems, solving complex engineering problems, and developing data-driven applications. My interests span Python development, backend engineering, distributed systems, cloud computing, and data engineering.
 
-I've recently expanded my skill set to include **Power BI**, a powerful tool for data visualization and business intelligence. This addition allows me to create compelling visualizations and reports, transforming raw data into actionable insights. My proficiency in both Power BI and Tableau enhances my capabilities in data-driven decision-making and analysis.
+I enjoy exploring system design concepts, developing practical applications, and continuously improving my problem-solving skills through hands-on projects.
 
-Throughout my academic journey, I consistently ranked at the top of my class in programming courses, showcasing a strong understanding of computer programming principles. I have completed intermediate courses in Python, frontend development, and Data Analytics, further enriching my knowledge and practical skills.
+---
 
-I thrive in collaborative environments and enjoy working on projects with a team. With my solid academic background, genuine enthusiasm for the industry, and a comprehensive skill set that now includes Power BI and Tableau, I believe I can be a valuable asset to any team. I possess excellent problem-solving abilities and can quickly identify efficient solutions to challenges, contributing effectively to upcoming projects with minimal supervision.
+## 💼 Professional Experience
 
-## 👀 Interests
+**Migration Analyst | Accenture**
 
-- Data Analysis Projects
-- Python Projects
-- Frontend Technologies
-- Playing Chess to Improve Strategic Thinking Skills
-- Teaching Python in My Locality
+- Working on enterprise application development and data migration workflows.
+- Analyzing, validating, and migrating data between legacy and target platforms.
+- Working with SQL Server, Java-based applications, JSP, and enterprise migration technologies.
+- Troubleshooting application issues and contributing to development improvements.
+- Collaborating with cross-functional teams to maintain data quality and application reliability.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Distributed File System Simulator
+**Python | Distributed Systems | Object-Oriented Programming**
+
+- Designed a Python-based distributed file system simulator to explore distributed storage concepts.
+- Implemented file replication and metadata management.
+- Explored consistency and fault-tolerant read/write operations.
+- Implemented crash recovery and handling of node failures.
+- Focused on reliability and data availability in distributed environments.
+
+### 2. Azure-Style Resource Load Balancer
+**Python | NumPy | Matplotlib | Cloud Computing | System Design**
+
+- Developed a cloud resource allocation and load-balancing simulator inspired by Azure-style infrastructure.
+- Implemented resource allocation strategies using IOPS, memory, and network utilization metrics.
+- Explored workload migration policies to minimize resource overload.
+- Analyzed resource utilization and workload distribution.
+- Focused on resource optimization, availability, and cloud infrastructure concepts.
+
+### 3. DataMind AI – Intelligent Data Analysis Platform
+**Python | Flask | Pandas | NumPy | SciPy | REST APIs**
+
+- Developed an intelligent data analysis platform for processing structured datasets.
+- Supports CSV, Excel, and JSON file processing through a web interface.
+- Designed REST APIs for file upload, validation, data processing, and automated analysis with JSON responses.
+- Implemented modular data-processing workflows for schema detection and data cleaning.
+- Explored automated statistical analysis, correlation, outlier detection, and insight generation.
+- Focused on simplifying exploratory data analysis through automation.
+
+### 4. Jarvis – AI-Powered Desktop Assistant
+**Python | Faster Whisper | ONNX Runtime | pyttsx3 | Playwright**
+
+- Developing a voice-controlled desktop assistant using Python.
+- Exploring speech recognition and wake-word detection.
+- Integrating text-to-speech for voice-based interactions.
+- Exploring desktop automation and browser interaction.
+- Building towards an intelligent assistant capable of automating everyday computer tasks.
+
+### 5. HR Analytics – Employee Performance Analysis
+**Python | SQL | Power BI**
+
+- Analyzed employee data to identify workforce trends and performance insights.
+- Used Python and SQL for data processing and analysis.
+- Developed interactive Power BI dashboards for visualization and reporting.
+
+### 6. Bike Sales Analysis
+**Python | Pandas | NumPy | Data Visualization**
+
+- Performed exploratory data analysis on bike sales datasets.
+- Identified customer behavior and sales trends.
+- Used data cleaning and visualization techniques to extract insights.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+
+### Backend & Web Development
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
+
+### Data Analytics & Data Engineering
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+
+### Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+
+### Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipseide&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+
+---
 
 ## 🌱 Currently Learning
 
-1. Advanced Data Structures and Algorithms
-2. Data Analytics and Machine Learning
+- Advanced Data Structures and Algorithms using Python.
+- Generative AI, Large Language Models, and AI Agents.
+- PySpark and distributed data processing.
+- Data Engineering and modern data pipelines.
+- Backend engineering and system design.
+- Python automation and intelligent applications.
 
-## 💞️ Looking to Collaborate On
-
-I'm passionate about collaborating with like-minded individuals on projects that involve:
-- Open Source Software Development
-- Data Analytics Projects
-- Projects Using Python
-- Software Development
-- Frontend Development Projects
+---
 
 ## 🏆 Achievements
 
-- Winner of hackathons conducted by **SR University**, **MGIT**, and **KITS** colleges, as well as platforms like **Unstop**
+- 🥇 Winner of hackathons conducted by SR University, MGIT, and KITS.
+- 🏅 Participated in and achieved recognition through Unstop hackathons.
+- 📜 Microsoft Azure AI Fundamentals.
+- 📜 AWS Academy Data Engineering Virtual Internship.
+- 📜 Cisco Python Essentials.
+- 📜 Infosys Data Analyst Crash Course.
+- 📜 HackerRank Python and SQL certifications.
 
-## 📈 Skills
+---
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white&style=flat)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=power-bi&logoColor=black&style=flat)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white&style=flat)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white&style=flat)
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat)
-![Data Analytics](https://img.shields.io/badge/-Data%20Analytics-FF6F61?logoColor=white&style=flat)
+## 🎯 Areas of Interest
 
-# My GitHub Profile
+- Software Engineering
+- Python Development
+- Backend Engineering
+- Distributed Systems
+- Cloud Computing
+- Data Engineering
+- Generative AI and AI Agents
+- Data Structures and Algorithms
+- System Design and Automation
 
-## Skills
-| Skill                      | Proficiency     |
-|----------------------------|-----------------|
-| Python                     | ![Python](https://img.shields.io/badge/Progress-100%25-brightgreen) |
-| Data Structures and Algorithms | ![Data Structures](https://img.shields.io/badge/Progress-85%25-yellowgreen) |
-| SQL                        | ![SQL](https://img.shields.io/badge/Progress-90%25-green) |
-| Pandas and NumPy           | ![Pandas](https://img.shields.io/badge/Progress-100%25-brightgreen) |
-| Power BI                   | ![Power BI](https://img.shields.io/badge/Progress-100%25-brightgreen) |
-| Data Analytics             | ![Data Analytics](https://img.shields.io/badge/Progress-90%25-green) |
-| Core Java                  | ![Java](https://img.shields.io/badge/Progress-70%25-yellow) |
-| HTML                       | ![HTML](https://img.shields.io/badge/Progress-80%25-yellowgreen) |
-| CSS                        | ![CSS](https://img.shields.io/badge/Progress-80%25-yellowgreen) |
+---
 
-## 📫 How to Reach Me
+## 📊 GitHub Statistics
 
-![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat) saitejathatikonda1@gmail.com
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat) [LinkedIn Profile](https://www.linkedin.com/in/sai-teja-thatikonda-876188235)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=28sai&show_icons=true&theme=github_dark&hide_border=true)
 
-<!---
-28sai/28sai is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=28sai&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+📧 **Email:** saitejathatikonda1@gmail.com
+
+💼 **LinkedIn:** [Sai Teja Thatikonda](https://www.linkedin.com/in/sai-teja-thatikonda-876188235)
+
+🐙 **GitHub:** [28sai](https://github.com/28sai)
+
+---
+
+⭐ *Building scalable solutions, exploring emerging technologies, and solving real-world problems through code.*
